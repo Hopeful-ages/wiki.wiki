@@ -75,26 +75,57 @@ São criadas a partir de `development` e seguem regras de nomenclatura validadas
 Após finalizar a tarefa, deve-se abrir um MR seguindo o template:
 
 
+**Para o Frontend**
 
-**Title**: descrição da tarefa ou correção (curta e direta).  
-**Description**:  
-
+```plaintext
 ## Link da Tarefa
-[Inserir link da tarefa do Trello]
+
+[Inserir link da tarefa do Clickup]
 
 ## Descrição
-[Explique brevemente o que foi implementado ou corrigido]
 
-## Checklist
-- [ ] Não deixou string literais no código
-- [ ] Utilizou variáveis padronizadas do design system
-- [ ] Não deixou código comentado
+[Descreva brevemente o propósito e as principais mudanças e adições que foram feitas nesta solicitação de Merge]
 
-## Screenshots (se aplicável)
-[Adicione imagens se necessário]
+## Critérios de aceitação
 
-- Selecione `Assign to me` no campo **Assignee**.  
-- Adicione **Labels** correspondentes.  
-- O merge deve ser feito com estratégia **squash-commits**.  
-- Após o merge, a branch deve ser excluída (responsabilidade do Ages III).  
+- [ ] Não deixou string literais no código.
+- [ ] Utilizou as variáveis padronizadas do design system (cor, títulos/fontes).
+- [ ] Não deixou código comentado.
+- [ ] Funcionalidade implementada conforme esperado  
 
+
+## Screenshots da tela/componente
+
+[Adicione capturas de tela ou imagens relevantes, se necessário.]
+```
+**Para o Backend**
+
+```plaintext
+
+## Link da Tarefa
+
+[Inserir link da tarefa do clickup]
+
+## Descrição
+
+[Descreva de forma resumida o propósito desta PR, mudanças realizadas, funcionalidades adicionadas ou bugs corrigidos]
+
+## Critérios de Aceitação
+
+- [ ] Não deixou string literais no código.
+- [ ] Realizou testes unitarios
+- [ ] Não deixou código comentado.
+- [ ] Funcionalidade implementada conforme esperado
+
+## Cenários / Testes Relevantes
+
+[Se aplicável, adicione cenários ou passos importantes para testar a funcionalidade, exemplo:]  
+
+- Cenário 1: Comportamento esperado  
+- Cenário 2: Validação de campos obrigatórios  
+- Cenário 3: Tratamento de erros  
+
+## Screenshots / Evidências
+
+[Adicione imagens, prints ou vídeos que ajudem na revisão, se aplicável]
+```
