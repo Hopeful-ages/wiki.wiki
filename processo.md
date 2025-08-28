@@ -62,11 +62,11 @@ São criadas a partir de `development` e seguem regras de nomenclatura validadas
 
 ### Commits
 
-- Mensagens de commit devem ser **curtas, claras e em português**.  
+- Mensagens de commit devem ser **curtas, claras e em inglês**.  
 - Evite adicionar arquivos desnecessários.  
 - Exemplo de commit:
    git add <arquivo>
-   git commit -m "ajuste na validação do formulário de login"
+   git commit -m "feature: add component header"
 
 ---
 
