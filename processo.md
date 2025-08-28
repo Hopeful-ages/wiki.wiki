@@ -44,7 +44,7 @@ São criadas a partir de `development` e seguem regras de nomenclatura validadas
 
 ⚠️No ClickUp,  localizar o ID próximo ao título **clicar sobre ele**, que ele será automaticamente copiado para a área de transferência. Depois, é só colar (`Ctrl + V` / `Cmd + V`) onde for necessário.
 
-<img src="./uploads/d0c6fcf364127f8496cd365d2c6de7b1/task.png" alt="Task" width="600"/>
+<img src="" alt="Task" width="600"/>
 
 
 ### Como criar uma branch
