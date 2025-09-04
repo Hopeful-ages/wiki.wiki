@@ -15,7 +15,62 @@ Esta página visa apresentar os padrões a serem utilizados no desenvolvimento d
 
 ##  Swagger
 
-Além de seguir os padrões determinados pela **arquitetura** e **estrutura de pastas** do projeto, é necessário **atualizar a estrutura do Swagger** conforme é realizado o desenvolvimento da aplicação.  
+Além de seguir os padrões determinados pela **arquitetura** e **estrutura de pastas** do projeto, é necessário **atualizar a estrutura do Swagger** conforme é realizado o desenvolvimento da aplicação.
+# :key: Fluxo de uso do Swagger com Login e Token
+
+1. **Abrir o Swagger**
+   - Acesse no navegador o link:  
+     :point_right: [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
+
+2. **Localizar o endpoint de Login**
+   - Na lista de endpoints, procure pelo recurso **`/login`**.
+   - Clique nele para expandir os detalhes.
+<p align="center">
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/7d931b5f-3a9a-4673-8f7e-fe70b1099df5" />
+</p>
+
+3. **Executar o Login**
+   - Clique no botão **`Try it out`**.
+   - Será exibido um corpo **JSON** no campo de request body, parecido com:  
+     ```json
+     {
+       "user": "string",
+       "senha": "string"
+     }
+     ```
+   - Substitua os valores de `"string"` pelos dados que estão cadastrados no banco, por exemplo:  
+     ```json
+     {
+       "user": "abner@naoinfomado.com",
+       "senha": "Senha"
+     }
+     ```
+   - Clique em **Execute**.
+<p align="center">
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/99394542-1040-45dd-820e-ca88d64822c8" />
+</p>
+
+4. **Obter o Token**
+  - A resposta da requisição conterá um campo `token`.  
+  - Copie apenas o valor do token, ou seja, o texto que aparece **entre as aspas** após `"token":"`.  
+<p align="center">
+  <img width="1367" height="163" alt="image" src="https://github.com/user-attachments/assets/72f81c1e-884a-4c42-9d4b-e2fd8880de4f" />
+</p>
+
+5. **Autorizar o Swagger**
+   - No canto superior direito do Swagger, clique no botão **Authorize** (ícone de cadeado :lock:).
+   - Vai abrir um modal pedindo o token de autenticação.
+   - Cole o token copiado.
+   - Confirme clicando em **Authorize** e depois **Close**.
+<p align="center">
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/e11cd8e4-e59a-4d39-ae54-39c3708e44bc" />
+</p>
+
+
+6. **Usar os Endpoints Protegidos**
+   - Agora todos os endpoints que exigem autenticação já estarão configurados para enviar o token no header (`Authorization: Bearer <token>`).
+   - Basta navegar pelos endpoints, clicar em **Try it out** e executar normalmente.
+
 
 As marcações do **Swagger** devem ser inseridas em:  
 - **Controllers**  
