@@ -1,7 +1,7 @@
-| [Home](home) | [**Escopo**](escopo) | [Processo](processo) | [Design/Mockups](design_mockups) | [Configuração](configuracao) | [Arquitetura](arquitetura) | [Gerência](gerencia) | [Código](codigo) | [BD](Banco de Dados) | [Qualidade Testes](qualidade) | [Frontend](frontend) | [Backend](backend) | [Analytics](analytics)
-| :----------: | :-------------------------------: | :------------------: | :--------------: | :--------------------------: | :--------------------: | :------------------------: | :--------------: | :---------------: | :--------------------: | :---------------: | :--------------------: | ------------: |
-# Bem vindo à Wiki do projeto Hopeful
+| [Home](home) | [**Escopo**](escopo) | [Processo](processo) | [Design/Mockups](design_mockups) | [Configuração](configuracao) | [Arquitetura](arquitetura) | [Gerência](gerencia) | [Código](codigo) | [[BD|Banco de Dados]] | [Qualidade Testes](qualidade) | [Frontend](frontend) | [Backend](backend) | [Analytics](analytics) |
+| :----------: | :------------------: | :------------------: | :------------------------------: | :--------------------------: | :------------------------: | :------------------: | :--------------: | :-----------------: | :--------------------------: | :-----------------: | :----------------: | :-------------------: |
 
+# Bem vindo à Wiki do projeto Hopeful
 
 ## Equipe
 
@@ -15,7 +15,7 @@
 - João Pedro Rossatti Dal Agnol  
 - Lucca Favero Marques  
 - Matheus Donadel Zanchetta  
-- Nicolas Dutra Tondo
+- Nicolas Dutra Tondo  
 - Rodrigo Macuglia Gagliardi de Lima  
 
 ### AGES II
@@ -35,3 +35,4 @@
 - Henrique Dalpisol Lopes  
 - Paulo Ricardo Carnovale Cardoso  
 - Thiago Goulart da Silva  
+
