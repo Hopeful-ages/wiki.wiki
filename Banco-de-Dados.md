@@ -18,4 +18,4 @@ Usamos H2 para testes de integração, porque é um banco de dados relacional le
 
 JPA (ORM)
 
-JPA Java Persistence API é uma especificação Java que define um conjunto de interfaces e padrões para o mapeamento objeto-relacional (ORM), facilitando a persistência de objetos Java em bancos de dados relacionais. Ela permite que desenvolvedores manipulem dados usando código Java, abstraindo a complexidade do SQL e permitindo que o aplicativo se conecte a diferentes frameworks ORM, como o Hibernate, que fornecem a implementação concreta
+JPA Java Persistence API é uma especificação Java que define um conjunto de interfaces e padrões para o mapeamento objeto-relacional (ORM), facilitando a persistência de objetos Java em bancos de dados relacionais. Ela permite que desenvolvedores manipulem dados usando código Java, abstraindo a complexidade do SQL e permitindo que o aplicativo se conecte a diferentes frameworks ORM, como o Hibernate, que fornecem a implementação concreta.
