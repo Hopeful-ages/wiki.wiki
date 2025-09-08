@@ -1,4 +1,4 @@
-| [Home](home) | [**Escopo**](escopo) | [Processo](processo) | [Design/Mockups](design_mockups) | [Configuração](configuracao) | [Arquitetura](arquitetura) | [Gerência](gerencia) | [Código](codigo) | [[BD|Banco de Dados]] | [Qualidade Testes](qualidade) | [Frontend](frontend) | [Backend](backend) | [Analytics](analytics) |
+| [Home](home) | [**Escopo**](escopo) | [Processo](processo) | [Design/Mockups](design_mockups) | [Configuração](configuracao) | [Arquitetura](arquitetura) | [Gerência](gerencia) | [Código](codigo) | [BD](Banco-de-Dados) | [Qualidade Testes](qualidade) | [Frontend](frontend) | [Backend](backend) | [Analytics](analytics) |
 | :----------: | :------------------: | :------------------: | :------------------------------: | :--------------------------: | :------------------------: | :------------------: | :--------------: | :-----------------: | :--------------------------: | :-----------------: | :----------------: | :-------------------: |
 
 # Bem vindo à Wiki do projeto Hopeful
@@ -35,4 +35,3 @@
 - Henrique Dalpisol Lopes  
 - Paulo Ricardo Carnovale Cardoso  
 - Thiago Goulart da Silva  
-
