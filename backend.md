@@ -154,6 +154,62 @@ Retorno :
   "status": "NOT_FOUND"
 }
 ```
+# 🔹 Padrão de Código: @Get (Controller + Service)
+1. A requisição chega no Controller e chama o método da service para buscar todas as instâncias no banco de dados.
+2. O método cityService.getAllCities() é chamado.
+3.A resposta é devolvida em formato JSON contendo a lista de CityResponseDTO.
+### Classe Controller
+```java
+@GetMapping
+@Operation(summary = "Get All Services", 
+           description = "Returns a list of all services available in the system")
+@ApiResponse(responseCode = "200", description = "Cities retrieved successfully")
+public ResponseEntity<List<CityResponseDTO>> getAllCities() {
+    List<CityResponseDTO> cities = cityService.getAllCities();
+    return ResponseEntity.ok(cities);
+}
+
+```
+### Classe Service
+```java
+public List<CityResponseDTO> getAllCities() {
+    List<City> cities = cityRepository.findAll();
+    return cities.stream()
+            .map(city -> new CityResponseDTO(city.getId(), city.getName(), city.getState()))
+            .toList();
+}
+```
+
+## Get By id
+### Classe Controller
+ 
+```java
+@GetMapping("/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
+    public ResponseEntity<UserResponseDTO> getUser(@PathVariable UUID id) {
+        return ResponseEntity.ok(service.getUserById(id));
+    }
+```
+### Na service
+```java
+    @Transactional
+    public UserResponseDTO getUserById(UUID id) {
+        
+        User user = userRepository
+            .findById(id)
+            .orElseThrow(() -> new NotFoundException("User not found"));
+        return modelMapper.map(user, UserResponseDTO.class);
+    }
+```
+
+
+
+
+
+
+
+
+
 
 Boas Práticas de Exceções
 
