@@ -14,7 +14,7 @@ Esta seção da documentação visa apresentar os padrões arquiteturais gerais 
 Esta subseção visa apresentar o padrão arquitetural front-back adotado.  
 #### Diagrama em alto nível da arquitetura:
 <p align="center">
-  <img src="uploads/54c1ece0a6121456055bc9022f2523e4/image.png" alt="Arquitetura MVC" width="600"/>
+  <img src="https://github.com/user-attachments/assets/0ce6506b-d161-4648-a5e8-f096e958402d" alt="Arquitetura MVC" width="600"/>
 </p>
 A arquitetura utilizada no projeto é a _Model-View-Controller_, que permite a separação entre as responsabilidades de uma aplicação em três camadas principais que serão responsáveis por organizar o código entre modelos, lógica de negócios e interfaces de forma separada.
 
