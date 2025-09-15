@@ -10,6 +10,8 @@ Esta página visa apresentar os padrões a serem utilizados no desenvolvimento d
 1. [Swagger](#swagger)  
 2. [📌 DTOs](#-dtos)  
 3. [Estrutura de Exceções](#estrutura-de-exce%C3%A7%C3%B5es)  
+4. [@Get (Controller + Service)](#-padrão-de-código-get-controller--service)
+
 
 ---
 
